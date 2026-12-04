@@ -1,4 +1,4 @@
-# Oi, Pedro Lucas :]
+# Oi, sou Pedro Lucas :]
 
 💻 Sou um desenvolvedor jovem e habilidoso consigo trabalhar com várias linguagens, com foco em **Python e Lua**.
 
